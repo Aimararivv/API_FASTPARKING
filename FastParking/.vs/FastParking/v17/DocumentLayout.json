@@ -1,0 +1,826 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\API FastParking\\FastParking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\reserva\\crearreservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\reserva\\crearreservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\espacioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\espacioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\tarifaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\tarifaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\loteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\loteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\services\\espacioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:services\\espacioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\tipoplaca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\tipoplaca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\lote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\models\\espacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:models\\espacio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\ivehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\ivehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\itarifaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\itarifaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\ireservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\ireservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\iloteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\iloteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\iespacioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\iespacioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\vehiculo\\vehiculodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\vehiculo\\vehiculodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\vehiculo\\crearvehiculodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\vehiculo\\crearvehiculodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\usuario\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\usuario\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\usuario\\crearusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\usuario\\crearusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\tarifa\\tarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\tarifa\\tarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\tarifa\\creartarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\tarifa\\creartarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\reserva\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\reserva\\reservadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\lote\\lotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\lote\\lotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\lote\\crealotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\lote\\crealotedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\espacio\\espaciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\espacio\\espaciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\espacio\\crearespaciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\espacio\\crearespaciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\dtos\\auth\\loginrespuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:dtos\\auth\\loginrespuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\data\\fastparkingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:data\\fastparkingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\tarifascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\tarifascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|c:\\api fastparking\\fastparking\\controllers\\lotescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494287B-F82A-4FDD-8DB9-E28F938A202A}|FastParking.csproj|solutionrelative:controllers\\lotescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAwIkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:31:27.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:06:52.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:30:06.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-15T15:06:49.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EspaciosController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\EspaciosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EspaciosController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\EspaciosController.cs",
+              "RelativeToolTip": "Controllers\\EspaciosController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:13:28.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservasController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\ReservasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReservasController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\ReservasController.cs",
+              "RelativeToolTip": "Controllers\\ReservasController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:20:41.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAuwEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:20:48.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrearReservaDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Reserva\\CrearReservaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Reserva\\CrearReservaDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Reserva\\CrearReservaDTO.cs",
+              "RelativeToolTip": "DTOs\\Reserva\\CrearReservaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:16:11.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\API FastParking\\FastParking\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T22:36:23.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:10:15.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VehiculoService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\VehiculoService.cs",
+              "RelativeDocumentMoniker": "Services\\VehiculoService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\VehiculoService.cs",
+              "RelativeToolTip": "Services\\VehiculoService.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAALAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:30:34.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\UsuarioService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Services\\UsuarioService.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:30:19.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TarifaService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\TarifaService.cs",
+              "RelativeDocumentMoniker": "Services\\TarifaService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\TarifaService.cs",
+              "RelativeToolTip": "Services\\TarifaService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:31:13.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReservaService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\ReservaService.cs",
+              "RelativeDocumentMoniker": "Services\\ReservaService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\ReservaService.cs",
+              "RelativeToolTip": "Services\\ReservaService.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAAAPsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:30:46.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoteService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\LoteService.cs",
+              "RelativeDocumentMoniker": "Services\\LoteService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\LoteService.cs",
+              "RelativeToolTip": "Services\\LoteService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAuwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:31:00.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EspacioService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Services\\EspacioService.cs",
+              "RelativeDocumentMoniker": "Services\\EspacioService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Services\\EspacioService.cs",
+              "RelativeToolTip": "Services\\EspacioService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:12:59.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "Models\\Vehiculo.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Vehiculo.cs",
+              "RelativeToolTip": "Models\\Vehiculo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:52:46.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:51:44.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TipoPlaca.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\TipoPlaca.cs",
+              "RelativeDocumentMoniker": "Models\\TipoPlaca.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\TipoPlaca.cs",
+              "RelativeToolTip": "Models\\TipoPlaca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:52:25.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Tarifa.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Tarifa.cs",
+              "RelativeDocumentMoniker": "Models\\Tarifa.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Tarifa.cs",
+              "RelativeToolTip": "Models\\Tarifa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:53:37.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:50:25.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "Models\\Reserva.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Reserva.cs",
+              "RelativeToolTip": "Models\\Reserva.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:53:51.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Marca.cs",
+              "RelativeDocumentMoniker": "Models\\Marca.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Marca.cs",
+              "RelativeToolTip": "Models\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:52:06.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Lote.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Lote.cs",
+              "RelativeDocumentMoniker": "Models\\Lote.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Lote.cs",
+              "RelativeToolTip": "Models\\Lote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:53:05.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Espacio.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Models\\Espacio.cs",
+              "RelativeDocumentMoniker": "Models\\Espacio.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Models\\Espacio.cs",
+              "RelativeToolTip": "Models\\Espacio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:53:20.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IVehiculoService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\IVehiculoService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IVehiculoService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\IVehiculoService.cs",
+              "RelativeToolTip": "Interfaces\\IVehiculoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:24:31.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IUsuarioService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\IUsuarioService.cs",
+              "RelativeToolTip": "Interfaces\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:24:15.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ITarifaService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\ITarifaService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITarifaService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\ITarifaService.cs",
+              "RelativeToolTip": "Interfaces\\ITarifaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:25:14.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IReservaService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\IReservaService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReservaService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\IReservaService.cs",
+              "RelativeToolTip": "Interfaces\\IReservaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:24:44.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ILoteService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\ILoteService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ILoteService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\ILoteService.cs",
+              "RelativeToolTip": "Interfaces\\ILoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:24:58.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IEspacioService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\IEspacioService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEspacioService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\IEspacioService.cs",
+              "RelativeToolTip": "Interfaces\\IEspacioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:11:08.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:23:51.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:29:47.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VehiculoDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Vehiculo\\VehiculoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Vehiculo\\VehiculoDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Vehiculo\\VehiculoDTO.cs",
+              "RelativeToolTip": "DTOs\\Vehiculo\\VehiculoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:14:21.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CrearVehiculoDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Vehiculo\\CrearVehiculoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Vehiculo\\CrearVehiculoDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Vehiculo\\CrearVehiculoDTO.cs",
+              "RelativeToolTip": "DTOs\\Vehiculo\\CrearVehiculoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:15:20.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Usuario\\UsuarioDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Usuario\\UsuarioDTO.cs",
+              "RelativeToolTip": "DTOs\\Usuario\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:12:41.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CrearUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Usuario\\CrearUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Usuario\\CrearUsuarioDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Usuario\\CrearUsuarioDTO.cs",
+              "RelativeToolTip": "DTOs\\Usuario\\CrearUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:13:44.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TarifaDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Tarifa\\TarifaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Tarifa\\TarifaDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Tarifa\\TarifaDTO.cs",
+              "RelativeToolTip": "DTOs\\Tarifa\\TarifaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:18:07.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CrearTarifaDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Tarifa\\CrearTarifaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Tarifa\\CrearTarifaDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Tarifa\\CrearTarifaDTO.cs",
+              "RelativeToolTip": "DTOs\\Tarifa\\CrearTarifaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:55:50.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ReservaDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Reserva\\ReservaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Reserva\\ReservaDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Reserva\\ReservaDTO.cs",
+              "RelativeToolTip": "DTOs\\Reserva\\ReservaDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:16:45.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoteDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Lote\\LoteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Lote\\LoteDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Lote\\LoteDTO.cs",
+              "RelativeToolTip": "DTOs\\Lote\\LoteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:17:15.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreaLoteDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Lote\\CreaLoteDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Lote\\CreaLoteDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Lote\\CreaLoteDTO.cs",
+              "RelativeToolTip": "DTOs\\Lote\\CreaLoteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:59:04.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EspacioDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Espacio\\EspacioDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Espacio\\EspacioDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Espacio\\EspacioDTO.cs",
+              "RelativeToolTip": "DTOs\\Espacio\\EspacioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:08:39.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CrearEspacioDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Espacio\\CrearEspacioDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Espacio\\CrearEspacioDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Espacio\\CrearEspacioDTO.cs",
+              "RelativeToolTip": "DTOs\\Espacio\\CrearEspacioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:09:18.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LoginRespuestaDTO.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\DTOs\\Auth\\LoginRespuestaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginRespuestaDTO.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\DTOs\\Auth\\LoginRespuestaDTO.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginRespuestaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T23:11:44.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FastParkingContext.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Data\\FastParkingContext.cs",
+              "RelativeDocumentMoniker": "Data\\FastParkingContext.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Data\\FastParkingContext.cs",
+              "RelativeToolTip": "Data\\FastParkingContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:38:13.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "VehiculosController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\VehiculosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VehiculosController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\VehiculosController.cs",
+              "RelativeToolTip": "Controllers\\VehiculosController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:55:25.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TarifasController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\TarifasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TarifasController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\TarifasController.cs",
+              "RelativeToolTip": "Controllers\\TarifasController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:06:57.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RolesController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T22:44:30.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LotesController.cs",
+              "DocumentMoniker": "C:\\API FastParking\\FastParking\\Controllers\\LotesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LotesController.cs",
+              "ToolTip": "C:\\API FastParking\\FastParking\\Controllers\\LotesController.cs",
+              "RelativeToolTip": "Controllers\\LotesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAqwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:00:20.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
